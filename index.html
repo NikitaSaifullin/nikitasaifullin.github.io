@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Портфолио Никиты Сайфуллина — Python-разработчик и создатель Telegram-ботов.">
+    <title>Никита Сайфуллин — разработчик</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="navbar">
+        <a class="logo" href="#home" aria-label="На главную">
+            <img src="img/Logo.svg" alt="Логотип Никиты Сайфуллина">
+        </a>
+        <a class="brand-name" href="#home" aria-label="Никита Сайфуллин — на главную">
+            <strong>Никита Сайфуллин</strong>
+            <span>разработчик</span>
+        </a>
+        <nav class="nav-links" aria-label="Основная навигация">
+            <a href="#home">главная</a>
+            <a href="#about">обо мне</a>
+            <a href="#cases">кейсы</a>
+            <a href="#contact">связь</a>
+        </nav>
+        <button class="theme-toggle" type="button" aria-label="Включить тёмную тему" aria-pressed="false">
+            <svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M20.2 15.6A8.5 8.5 0 0 1 8.4 3.8 8.5 8.5 0 1 0 20.2 15.6Z"></path>
+            </svg>
+            <svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="12" r="4"></circle>
+                <path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path>
+            </svg>
+            <span class="theme-toggle-label">Тема</span>
+        </button>
+        <button class="menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false">
+            <span></span>
+            <span></span>
+        </button>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-copy">
+                <p class="eyebrow">Python-разработчик</p>
+                <h1>Никита<br>Сайфуллин</h1>
+                <p class="hero-summary">Создаю Telegram-ботов и небольшие веб-сервисы: от идеи и прототипа до размещения и поддержки.</p>
+                <div class="hero-buttons">
+                    <a href="#cases" class="btn btn-primary">смотреть проекты <span aria-hidden="true">↗</span></a>
+                    <a href="#contact" class="text-link">связаться</a>
+                </div>
+            </div>
+            <div class="hero-art" aria-label="Логотип Никиты Сайфуллина">
+                <div class="hero-art-top">
+                    <span>ПОРТФОЛИО</span>
+                    <span>2026</span>
+                </div>
+                <img src="img/Logo.svg" alt="">
+                <div class="hero-art-bottom">
+                    <strong>Код, который<br>решает задачи.</strong>
+                    <span>Python · Telegram · Web</span>
+                </div>
+            </div>
+            <div class="hero-meta" aria-label="Краткая информация">
+                <div>
+                    <span>Основной стек</span>
+                    <strong>Python · HTML/CSS · JS</strong>
+                </div>
+                <div>
+                    <span>Направление</span>
+                    <strong>Telegram API · AI-интеграции</strong>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about">
+            <div class="section-heading">
+                <p class="eyebrow">01 / обо мне</p>
+                <h2>Умею довести<br>идею до работающего бота.</h2>
+            </div>
+            <div class="about-content">
+                <p class="about-lead">Начинающий разработчик с практическим опытом в Python, Telegram API и веб-технологиях.</p>
+                <p>Интересуюсь задачами, где можно получить понятный результат: собрать бота, подключить сервисы, обработать данные и разместить решение на сервере.</p>
+                <div class="skills">
+                    <div class="skill-row"><span>01</span><strong>Python</strong><p>боты, автоматизация, обработка данных</p></div>
+                    <div class="skill-row"><span>02</span><strong>HTML / CSS / JS</strong><p>адаптивная верстка и интерфейсы</p></div>
+                    <div class="skill-row"><span>03</span><strong>Telegram API</strong><p>разработка и размещение ботов</p></div>
+                    <div class="skill-row"><span>04</span><strong>AI-интеграции</strong><p>подключение моделей к сервисам</p></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="cases" class="cases">
+            <div class="section-heading">
+                <p class="eyebrow">02 / проекты</p>
+                <h2>Избранные<br>проекты</h2>
+            </div>
+            <div class="projects-grid">
+                <a href="https://github.com/NikitaSaifullin/tgbot-shop-ai-assistant" target="_blank" rel="noopener noreferrer" class="project-card">
+                    <div class="project-number">01</div>
+                    <div class="project-details">
+                        <p class="project-stack">Python · Telegram · AI</p>
+                        <h3>Telegram-бот с ИИ</h3>
+                        <p>Диалоговый помощник с интеграцией искусственного интеллекта и командным интерфейсом.</p>
+                    </div>
+                    <span class="project-arrow" aria-hidden="true">↗</span>
+                </a>
+
+                <a href="https://github.com/NikitaSaifullin/log-inspector" target="_blank" rel="noopener noreferrer" class="project-card">
+                    <div class="project-number">02</div>
+                    <div class="project-details">
+                        <p class="project-stack">C++ · анализ логов</p>
+                        <h3>Log Inspector</h3>
+                        <p>Утилита для поиска аномалий и подозрительной активности в серверных логах.</p>
+                    </div>
+                    <span class="project-arrow" aria-hidden="true">↗</span>
+                </a>
+
+                <a href="https://github.com/NikitaSaifullin/wb-price-tracker" target="_blank" rel="noopener noreferrer" class="project-card">
+                    <div class="project-number">03</div>
+                    <div class="project-details">
+                        <p class="project-stack">Python · Telegram · отчеты</p>
+                        <h3>Трекер цен Wildberries</h3>
+                        <p>Сбор данных о товарах, отслеживание изменений и генерация отчетов.</p>
+                    </div>
+                    <span class="project-arrow" aria-hidden="true">↗</span>
+                </a>
+            </div>
+            <div class="github-link">
+                <p>Больше работы на GitHub</p>
+                <a href="https://github.com/NikitaSaifullin" target="_blank" rel="noopener noreferrer" class="text-link">github.com/NikitaSaifullin ↗</a>
+            </div>
+        </section>
+
+        <section id="contact" class="contact">
+            <div class="section-heading">
+                <p class="eyebrow">03 / связь</p>
+                <h2>Есть задача<br>или предложение?</h2>
+            </div>
+            <div class="contact-content">
+                <p>Напишите на почту — отвечу как можно скорее.</p>
+                <button class="email-button" type="button" data-email="nicitasaifullin@yandex.ru">
+                    <span>nicitasaifullin@yandex.ru</span>
+                    <span class="copy-label">скопировать</span>
+                </button>
+                <a class="text-link" href="https://github.com/NikitaSaifullin" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Никита Сайфуллин</p>
+        <a href="#home">наверх ↑</a>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
